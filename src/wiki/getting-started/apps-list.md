@@ -3440,6 +3440,26 @@ A partial implementation of Google's Quick Share protocol that lets you send and
 Packet may require Bluetooth to be enabled for some devices. The devices must be connected to a Wi-Fi network with mDNS.
 ```
 
+### <img src="/img/app-icons/Passkey Fixer/icon-64.png" height=32> ***[Passkey Fixer](https://github.com/Botspot/pi-apps/tree/master/apps/Passkey%20Fixer)***
+https://github.com/pando85/passless - passless by pando85 (https://github.com/pando85/passless)
+Added to Pi-Apps by Botspot<br />
+ARM64 ONLY
+```
+Use passkeys in Chromium and Firefox without a phone or a hardware security key
+This installs passless, a software FIDO2 authenticator that your browser sees as a USB security key. (like Yubikey) No browser extension is needed, and this should work on all browsers and other apps.
+
+How to use it: there is nothing to launch. passless runs in the background after you log in. When a website offers to create a passkey or sign in with one, choose the "security key" option in the browser's dialog, then click Accept on the notification that appears.
+
+Your passkeys are stored encrypted in ~/.password-store/fido2, compatible with the pass password manager. The encryption key's passphrase is kept in your login keyring, the same way Chromium protects its saved passwords, so you never have to type it.
+
+If no notification server is installed (Raspberry Pi OS has none), xfce4-notifyd is added so approvals show Accept/Deny buttons.
+
+Notes:
+- If Chromium asks you to turn on Bluetooth, just choose Cancel and it should work. On my device I can just ignore chromium's bluetooth question and just click Accept on the notification.
+- A software authenticator is less secure than a hardware security key: anyone who gets full access to your user account can copy the passkeys.
+- To check on the service from a terminal: systemctl --user status passless
+```
+
 ### <img src="/img/app-icons/PeaZip/icon-64.png" height=32> ***[PeaZip](https://github.com/Botspot/pi-apps/tree/master/apps/PeaZip)***
 https://peazip.github.io - @ryanfortner (GitHub)<br />
 ARM64 ONLY - 13,437 Users!!
