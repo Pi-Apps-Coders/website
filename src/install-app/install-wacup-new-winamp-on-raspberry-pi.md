@@ -7,7 +7,14 @@ description: Install WACUP (new WinAmp) on Raspberry Pi using Pi-Apps
 # Install <img src="/img/app-icons/WACUP (new WinAmp)/icon-64.png" height=24> WACUP (new WinAmp) on <img src=/img/other-icons/raspberrypi-icon.svg height=24> Raspberry Pi
 
 ## <img src="/img/app-icons/WACUP (new WinAmp)/icon-64.png"> WACUP (new WinAmp)
-> Cross-platform audio player - emulated Windows app
+> The classic Winamp music player, revived and modernized - runs in Wine
+> WACUP (WinAmp Community Update Project) is a continuation of Winamp 5.x led by a former Winamp developer. It keeps the look and feel of the original while fixing bugs and adding features.https://getwacup.com/
+> Supports classic and modern Winamp skins, the Milkdrop visualizer, a media library, playlists, internet radio, CD ripping, and most existing Winamp plugins. Plays nearly every audio format, including MP3, FLAC, AAC, OGG, WAV, and module/chiptune files.
+> 
+> This is a Windows app, so it runs through Wine (installed automatically).
+> 
+> To run: Menu -> Wine -> Programs -> WACUP -> WACUP
+> To run in a terminal: wine "C:\Program Files\WACUP\wacup.exe"
 
 Fortunately, WACUP (new WinAmp) is very easy to install on your Raspberry Pi in just two steps.
 1. Install Pi-Apps - the best app installer for Raspberry Pi.

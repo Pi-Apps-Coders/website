@@ -2218,7 +2218,14 @@ https://getwacup.com/ - Botspot for the scripts
 ralf1307 (github) issue #192 for the suggestion.<br />
 ARM32/ARM64 - 2,928 Users!
 ```
-Cross-platform audio player - emulated Windows app
+The classic Winamp music player, revived and modernized - runs in Wine
+WACUP (WinAmp Community Update Project) is a continuation of Winamp 5.x led by a former Winamp developer. It keeps the look and feel of the original while fixing bugs and adding features.https://getwacup.com/
+Supports classic and modern Winamp skins, the Milkdrop visualizer, a media library, playlists, internet radio, CD ripping, and most existing Winamp plugins. Plays nearly every audio format, including MP3, FLAC, AAC, OGG, WAV, and module/chiptune files.
+
+This is a Windows app, so it runs through Wine (installed automatically).
+
+To run: Menu -> Wine -> Programs -> WACUP -> WACUP
+To run in a terminal: wine "C:\Program Files\WACUP\wacup.exe"
 ```
 
 ### <img src="/img/app-icons/Waveform/icon-64.png" height=32> ***[Waveform](https://github.com/Botspot/pi-apps/tree/master/apps/Waveform)***
