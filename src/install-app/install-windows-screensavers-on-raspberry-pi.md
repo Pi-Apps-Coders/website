@@ -7,13 +7,13 @@ description: Install Windows Screensavers on Raspberry Pi using Pi-Apps
 # Install <img src="/img/app-icons/Windows Screensavers/icon-64.png" height=24> Windows Screensavers on <img src=/img/other-icons/raspberrypi-icon.svg height=24> Raspberry Pi
 
 ## <img src="/img/app-icons/Windows Screensavers/icon-64.png"> Windows Screensavers
-> 14 Windows screensavers that run well on Raspberry Pi.
+> 15 Windows screensavers that run well on Raspberry Pi.
 > 
 > Once installed, you can launch Botspot's Screensavers GUI from:
 > Menu -> Preferences -> Windows Screensavers.
 > To run in terminal: ~/Screensavers/gui
 > 
-> Preview a screensaver, change its settings, and enable it to run after a specified duration of inactivity. The screensaver will not start while audio is playing.
+> Preview a screensaver, change its settings, and enable it to run after a specified duration of inactivity. The screensaver will not start while a video is playing (on Wayland), or while audio is playing (on X11).
 > 
 > Note: If you don't have Wine installed, this app will install it for you.
 > 

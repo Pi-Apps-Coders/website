@@ -152,13 +152,13 @@ To run in a terminal: ulauncher
 https://github.com/Botspot/Screensavers - Botspot<br />
 ARM32/ARM64 - 7,094 Users!
 ```
-14 Windows screensavers that run well on Raspberry Pi.
+15 Windows screensavers that run well on Raspberry Pi.
 
 Once installed, you can launch Botspot's Screensavers GUI from:
 Menu -> Preferences -> Windows Screensavers.
 To run in terminal: ~/Screensavers/gui
 
-Preview a screensaver, change its settings, and enable it to run after a specified duration of inactivity. The screensaver will not start while audio is playing.
+Preview a screensaver, change its settings, and enable it to run after a specified duration of inactivity. The screensaver will not start while a video is playing (on Wayland), or while audio is playing (on X11).
 
 Note: If you don't have Wine installed, this app will install it for you.
 
