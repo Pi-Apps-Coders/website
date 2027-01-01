@@ -17,8 +17,8 @@ description: Install Vdesktop on Nvidia Jetson using Pi-Apps
 > - Many images on the web can boot without downloading them completely first.
 > 
 > To run: Menu -> System Tools -> Vdesktop
-> To run in a terminal: ~/.local/share/vdesktop/app/vdesktop
-> To see all options for the terminal: ~/.local/share/vdesktop/app/vdesktop help
+> To run in a terminal: vdesktop
+> To see all options for the terminal: vdesktop help
 > 
 > NOTE: Windows, Android, and other systems that need their own kernel will not work. To run Windows, use the Botspot Virtual Machine app.
 > Systems made for Intel/AMD processors can boot, but they are emulated and much slower.
